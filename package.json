@@ -1,0 +1,30 @@
+{
+  "name": "codex-extensions",
+  "version": "1.0.0",
+  "description": "Official Codex extension registry — source providers for the Codex novel reader (Android, Desktop, Server).",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node test/runner.js",
+    "test:royalroad": "node test/runner.js royalroad",
+    "test:scribblehub": "node test/runner.js scribblehub",
+    "test:freewebnovel": "node test/runner.js freewebnovel",
+    "validate": "node test/runner.js --validate-index"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codex-reader/codex-extensions"
+  },
+  "keywords": [
+    "codex",
+    "extensions",
+    "novel",
+    "reader",
+    "scraper",
+    "registry"
+  ]
+}

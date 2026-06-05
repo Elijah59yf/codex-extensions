@@ -1,0 +1,44 @@
+[
+  {
+    "id": "royalroad",
+    "name": "Royal Road",
+    "lang": "en",
+    "version": "1.0.0",
+    "nsfw": false,
+    "baseUrl": "https://www.royalroad.com",
+    "description": "Western novels and original fiction",
+    "file": "extensions/royalroad.js",
+    "author": "Codex Team",
+    "tags": ["fantasy", "scifi", "original"],
+    "requiresLogin": false,
+    "hasCloudflare": false
+  },
+  {
+    "id": "scribblehub",
+    "name": "Scribble Hub",
+    "lang": "en",
+    "version": "1.0.0",
+    "nsfw": false,
+    "baseUrl": "https://www.scribblehub.com",
+    "description": "Community-driven fiction platform",
+    "file": "extensions/scribblehub.js",
+    "author": "Codex Team",
+    "tags": ["fantasy", "romance", "original"],
+    "requiresLogin": false,
+    "hasCloudflare": true
+  },
+  {
+    "id": "freewebnovel",
+    "name": "FreeWebNovel",
+    "lang": "en",
+    "version": "1.0.0",
+    "nsfw": false,
+    "baseUrl": "https://freewebnovel.com",
+    "description": "Large collection of translated and original web novels",
+    "file": "extensions/freewebnovel.js",
+    "author": "Codex Team",
+    "tags": ["fantasy", "romance", "translated", "chinese"],
+    "requiresLogin": false,
+    "hasCloudflare": true
+  }
+]
